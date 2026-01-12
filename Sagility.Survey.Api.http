@@ -1,0 +1,6 @@
+@Sagility.Survey.Api_HostAddress = http://localhost:5296
+
+GET {{Sagility.Survey.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
